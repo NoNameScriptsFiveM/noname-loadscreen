@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NoName — Loading</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="root">
+    <!-- ================= Fond ================= -->
+    <div id="bg">
+      <div id="bg-fallback">
+        <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+      </div>
+      <video id="bg-video" muted loop playsinline autoplay preload="auto"></video>
+      <div class="shade"></div>
+      <div class="vignette"></div>
+      <div class="grain"></div>
+    </div>
+
+    <div id="ui">
+      <!-- ================= Haut gauche : identité ================= -->
+      <header id="brand">
+        <div id="brand-name">
+          <img id="brand-logo" class="hidden" alt="">
+          <h1 id="brand-text"></h1>
+          <span id="brand-badge"></span>
+        </div>
+        <p id="brand-tagline"></p>
+        <p id="brand-welcome" class="hidden"></p>
+      </header>
+
+      <!-- ================= Haut droite : lecteur ================= -->
+      <section id="player">
+        <div class="eq" id="eq"><i></i><i></i><i></i><i></i></div>
+        <div class="track">
+          <div class="marquee"><span id="np-title"></span></div>
+          <span class="artist" id="np-artist"></span>
+        </div>
+        <div class="controls">
+          <button class="ctl" id="btn-prev" title="Précédente">
+            <svg viewBox="0 0 24 24"><path d="M19 20 9 12l10-8v16Z"/><path d="M5 19V5"/></svg>
+          </button>
+          <button class="ctl main" id="btn-play" title="Lecture / pause">
+            <svg class="i-play" viewBox="0 0 24 24"><path d="M7 4v16l13-8L7 4Z"/></svg>
+            <svg class="i-pause" viewBox="0 0 24 24"><path d="M8 4v16M16 4v16"/></svg>
+          </button>
+          <button class="ctl" id="btn-next" title="Suivante">
+            <svg viewBox="0 0 24 24"><path d="m5 4 10 8-10 8V4Z"/><path d="M19 5v14"/></svg>
+          </button>
+        </div>
+        <div class="volume">
+          <button class="ctl sm" id="btn-mute" title="Muet">
+            <svg class="i-vol" viewBox="0 0 24 24"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>
+            <svg class="i-mute" viewBox="0 0 24 24"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="m22 9-6 6M16 9l6 6"/></svg>
+          </button>
+          <input type="range" id="vol" min="0" max="100" step="1">
+        </div>
+        <div class="seek"><span id="seek-fill"></span></div>
+      </section>
+
+      <!-- ================= Bas ================= -->
+      <footer id="bottom">
+        <div id="tip-wrap">
+          <svg viewBox="0 0 24 24"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2Z"/></svg>
+          <p id="tip"></p>
+        </div>
+
+        <div id="progress">
+          <div class="row">
+            <span id="stage"></span>
+            <span id="pct">0%</span>
+          </div>
+          <div class="bar"><span id="bar-fill"></span><span id="bar-glow"></span></div>
+          <div class="row sub">
+            <span id="log"></span>
+            <span id="players" class="hidden"></span>
+          </div>
+        </div>
+
+        <div id="side">
+          <div id="socials"></div>
+          <span id="hint"></span>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <audio id="audio" preload="auto"></audio>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
