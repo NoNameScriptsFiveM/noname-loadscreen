@@ -34,7 +34,7 @@ Video background · music player · real loading progress · English & French
 
 ## 📦 Installation
 
-1. Download this repository (**Code → Download ZIP**), extract it, rename the folder to `noname-loadscreen` and put it in your `resources`.
+1. Download **`noname-loadscreen.zip`** from the [latest release](https://github.com/NoNameScriptsFiveM/noname-loadscreen/releases/latest), extract it and put the `noname-loadscreen` folder in your `resources`. (Using **Code → Download ZIP** instead? Rename the folder to `noname-loadscreen`.)
 2. Remove or stop your old loading screen (only one `loadscreen` resource can run at a time).
 3. Put your video in `html/media/background.webm` and your music in `html/music/` (see the `README.txt` in each folder).
 4. Edit `html/config.js`: language, server name, badge, color, music, tips, Discord link.
